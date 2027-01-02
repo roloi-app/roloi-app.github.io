@@ -1,0 +1,81 @@
+<!doctype html>
+<!--
+  DRAFT (2 Jan 2027), not published. For the site as site/delete-account.html, next to privacy.html and support.html
+  (same header, footer and style.css). Google Play asks for this page's address in Data safety ("Delete account URL").
+  Placeholders as on the other pages: roloi.app@gmail.com (roloi.app@gmail.com, filled in the Drive draft), 2 January 2027 (the publish day, filled at publish).
+
+  Why an email request, not a signed-in web page: the site is static (GitHub Pages; the privacy policy promises it sets no
+  cookies and runs no scripts), and Play accepts a page that tells people how to ask for deletion without the app. A
+  signed-in web page would need a web sign-in with Google and Apple on the site and a server function behind it: more
+  code and more to secure, for the same result. The app's own Delete my account stays the main path (at once).
+
+  Verification (so nobody deletes someone else's account):
+  - Google accounts: the request comes from the Google address the account was made with (Supabase keeps it), so the
+    sender is the owner.
+  - Apple accounts: Roloi never asks Apple for an email address, so no email can prove who owns the account, and a
+    handle is public: anyone could name it. So Apple accounts are deleted only in the app, after Sign in with Apple
+    (the only real proof we have; a signed-in web page would need a web sign-in the static site doesn't have).
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Delete your Roloi account</title>
+<meta name="description" content="How to delete your Roloi account and the data on our server: in the app at once, or by email without the app.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="wordmark" href="./">ROLOI</a>
+  <nav><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav>
+</header>
+<main>
+  <h1>Delete your Roloi account</h1>
+  <p class="meta">Last updated: 2 January 2027. Contact: <a href="mailto:roloi.app@gmail.com">roloi.app@gmail.com</a>.</p>
+
+  <h2>In short</h2>
+  <div class="box">
+    <p>In the Roloi app: <strong>Settings &rarr; Account &rarr; Delete my account</strong> deletes your account and everything our server holds for it, at once. Without the app, an account made with Continue with Google can be deleted by email from that Google address, within 7 days. An account made with Sign in with Apple is deleted in the app. The workouts on your phone are not on our server: they stay on your phone until you delete the app.</p>
+  </div>
+
+  <h2>In the app (at once)</h2>
+  <ol>
+    <li>Open Roloi on your phone (iPhone or Android).</li>
+    <li>Go to <strong>Settings &rarr; Account</strong>.</li>
+    <li>Tap <strong>Delete my account</strong>, then <strong>Delete</strong>.</li>
+  </ol>
+  <p>If you deleted the app: install Roloi again, sign in the same way as before (<strong>Continue with Google</strong> on Android, or Sign in with Apple), then follow the steps above.</p>
+
+  <h2>Without the app (Google accounts, by email)</h2>
+  <p>Write to <a href="mailto:roloi.app@gmail.com?subject=Delete%20my%20Roloi%20account">roloi.app@gmail.com</a> with the subject <strong>Delete my Roloi account</strong>.</p>
+  <ul>
+    <li><strong>You signed in with Google:</strong> write from that Google address. That is how we know the account is yours. Add your Roloi handle (for example @alex) if you remember it.</li>
+    <li><strong>You signed in with Apple:</strong> deletion is done in the app: Settings &rarr; Account &rarr; Delete my account. If you no longer have the app, install it, sign in with Apple, and delete. We can't delete these accounts by email: Roloi never receives your email address from Apple, so an email can't show the account is yours, and we never delete an account because someone names its handle.</li>
+  </ul>
+  <p>We reply when it is done, normally within 7 days and never later than 30 days after your email.</p>
+
+  <h2>What is deleted</h2>
+  <p>Everything our server keeps for your account:</p>
+  <ul>
+    <li>your profile: name, handle, photo, and whether it is private;</li>
+    <li>your posted workouts and their points;</li>
+    <li>who you follow, who follows you, and follow requests;</li>
+    <li>the likes you gave and got, your groups and group invitations (a group you own passes to another member), and nudges;</li>
+    <li>the people you blocked, the reports you sent and reports about you;</li>
+    <li>your notifications, your notification switches and your phone's push token;</li>
+    <li>the account itself, including the Google or Apple sign-in linked to it (for Apple, we also tell Apple to end Roloi's sign-in);</li>
+    <li>every workout you sent with <strong>Share my workouts</strong>: from our server at once, and from our training copy within 30 days.</li>
+  </ul>
+  <p>We keep nothing of the account after it is deleted.</p>
+
+  <h2>What stays on your phone</h2>
+  <p>Your workouts (sets, reps, rests, heart rate, scores, cards and notes) are stored on your phone only, with or without an account. Deleting your account does not delete them. Deleting the Roloi app deletes them. A backup of your phone (iCloud on iPhone, your Google backup on Android) may still hold a copy until that backup is replaced. If you want to keep them, use <strong>Settings &rarr; Your data &rarr; Export my history</strong> first.</p>
+
+  <h2>Only your shared workouts, not the account</h2>
+  <p><strong>Settings &rarr; Help improve Roloi &rarr; Delete my shared data</strong> deletes only the workouts you sent with Share my workouts and keeps your account. See the <a href="privacy.html">privacy policy</a>.</p>
+</main>
+<footer>
+  <p><a href="./">Roloi</a> &middot; <a href="support.html">Support</a> &middot; <a href="privacy.html">Privacy</a></p>
+</footer>
+</body>
+</html>
